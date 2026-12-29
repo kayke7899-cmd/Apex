@@ -134,15 +134,6 @@ Ao iniciar, o sistema exibe o menu de cadastro e login. Depois do login, é poss
 - A senha é exibida enquanto é digitada no terminal.
 - A validação de CPF confere o formato e rejeita números com todos os dígitos iguais, mas ainda não valida os dígitos verificadores.
 
-## Próximos passos
-
-- Persistir os dados, inicialmente em arquivo e depois em banco de dados
-- Estudar SQL e PostgreSQL
-- Evoluir o back-end para Spring Boot e API REST
-- Adicionar testes automatizados
-- Permitir alterar e excluir transações
-- Melhorar a experiência do menu no terminal
-
 ## Autor
 
 Desenvolvido por **Kayke Augusto**, estudante de Análise e Desenvolvimento de Sistemas, como projeto de estudo e prática de desenvolvimento back-end com Java.
