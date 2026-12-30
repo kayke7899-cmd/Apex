@@ -203,15 +203,6 @@ Ao iniciar, o sistema exibe o menu de cadastro e login. Depois do login, é poss
 - O arquivamento de contas e categorias ainda precisa de atualização persistente nos repositories e de opção no menu.
 - Ainda não há testes automatizados.
 
-## Próximos passos
-
-- Adicionar testes automatizados
-- Persistir edição e arquivamento de contas e categorias
-- Permitir alterar e excluir transações
-- Estudar HTTP e APIs REST
-- Evoluir o back-end para Spring Boot
-- Melhorar a experiência do menu no terminal
-
 ## Autor
 
 Desenvolvido por **Kayke Augusto**, estudante de Análise e Desenvolvimento de Sistemas, como projeto de estudo e prática de desenvolvimento back-end com Java.
