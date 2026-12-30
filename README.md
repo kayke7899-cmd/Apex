@@ -108,7 +108,6 @@ Apex/
         │   ├── SenhaEncoder.java
         │   ├── Pbkdf2SenhaEncoder.java
         │   ├── UsuarioRepository.java
-        │   ├── UsuarioRepositoryMemoria.java
         │   ├── UsuarioRepositoryJdbc.java
         │   └── Service/
         │       ├── CadastroUsuarioService.java
@@ -117,7 +116,6 @@ Apex/
         ├── Conta/
         │   ├── Conta.java
         │   ├── ContaRepository.java
-        │   ├── ContaRepositoryMemoria.java
         │   ├── ContaRepositoryJdbc.java
         │   └── Service/
         │       └── ContaService.java
@@ -125,7 +123,6 @@ Apex/
         │   ├── Categoria.java
         │   ├── TipoCategoria.java
         │   ├── CategoriaRepository.java
-        │   ├── CategoriaRepositoryMemoria.java
         │   ├── CategoriaRepositoryJdbc.java
         │   └── Service/
         │       └── CategoriaService.java
@@ -135,13 +132,10 @@ Apex/
             ├── FormaPagamento.java
             ├── RelatorioMensal.java
             ├── TransacaoRepository.java
-            ├── TransacaoRepositoryMemoria.java
             ├── TransacaoRepositoryJdbc.java
             └── Service/
                 └── TransacaoService.java
 ```
-
-Os repositories em memória foram mantidos para estudo e testes sem banco. O programa principal usa os repositories JDBC.
 
 ## Como executar
 
